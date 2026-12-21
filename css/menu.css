@@ -1,0 +1,13 @@
+.regure-menu {
+    width: 30%;
+    display: inline-block;
+    margin: 0 0.5% 20px;
+    box-sizing: border-box;
+    text-align: left;
+    vertical-align: top;
+}
+
+.menu-list {
+    text-align: center;
+    margin-top: 150px;
+}
